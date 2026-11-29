@@ -3,15 +3,15 @@
     "last_sent_at": "2026-11-23T04:17:53.940225+00:00"
   },
   "failtrack:iherb:https://iherb.co/GC15xmUh?rcode=RIS7436&utm_medium=appshare": {
-    "count": 0,
+    "count": 1,
     "last_notified_at": null
   },
   "failtrack:iherb:https://iherb.co/cWt7YSm?utm_medium=appshare": {
-    "count": 3,
-    "last_notified_at": "2026-11-28T23:00:39.720618+00:00"
+    "count": 0,
+    "last_notified_at": null
   },
   "failtrack:iherb:https://iherb.co/eY8Kugq3?rcode=RIS7436&utm_medium=appshare": {
-    "count": 0,
+    "count": 1,
     "last_notified_at": null
   },
   "failtrack:iherb:https://iherb.co/tEcntWXT?rcode=RIS7436&utm_medium=appshare": {
@@ -19,7 +19,7 @@
     "last_notified_at": null
   },
   "failtrack:momo:https://www.momoshop.com.tw/product/12669677?simOrderYn=0": {
-    "count": 57,
+    "count": 58,
     "last_notified_at": "2026-11-27T15:41:38.254687+00:00"
   },
   "iherb:141329": {
@@ -180,7 +180,7 @@
     "last_notified_price": 20.99,
     "last_original_price": null,
     "last_price": 20.99,
-    "last_seen_at": "2026-11-27T15:41:38.254687+00:00",
+    "last_seen_at": "2026-11-29T04:06:16.481276+00:00",
     "name": "Trace, 甘氨酸鎂粉，葡萄味，6.35 盎司（180 克）",
     "url": "https://iherb.co/cWt7YSm?utm_medium=appshare"
   },
@@ -362,7 +362,7 @@
     "last_notified_price": 46.38,
     "last_original_price": null,
     "last_price": 66.26,
-    "last_seen_at": "2026-11-28T23:00:39.720618+00:00",
+    "last_seen_at": "2026-11-29T04:06:16.481276+00:00",
     "name": "挪帝克, Ultimate Omega®，檸檬味，8 液量盎司（237 毫升）",
     "url": "https://iherb.co/tEcntWXT?rcode=RIS7436&utm_medium=appshare"
   },
