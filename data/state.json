@@ -1,6 +1,6 @@
 {
   "_weekly_digest": {
-    "last_sent_at": "2026-11-23T04:17:53.940225+00:00"
+    "last_sent_at": "2026-11-30T04:44:09.976213+00:00"
   },
   "failtrack:iherb:https://iherb.co/GC15xmUh?rcode=RIS7436&utm_medium=appshare": {
     "count": 0,
@@ -11,15 +11,15 @@
     "last_notified_at": null
   },
   "failtrack:iherb:https://iherb.co/eY8Kugq3?rcode=RIS7436&utm_medium=appshare": {
-    "count": 1,
+    "count": 2,
     "last_notified_at": null
   },
   "failtrack:iherb:https://iherb.co/tEcntWXT?rcode=RIS7436&utm_medium=appshare": {
-    "count": 1,
+    "count": 0,
     "last_notified_at": null
   },
   "failtrack:momo:https://www.momoshop.com.tw/product/12669677?simOrderYn=0": {
-    "count": 60,
+    "count": 61,
     "last_notified_at": "2026-11-27T15:41:38.254687+00:00"
   },
   "iherb:141329": {
@@ -185,7 +185,7 @@
     "last_notified_price": 20.99,
     "last_original_price": null,
     "last_price": 702.0,
-    "last_seen_at": "2026-11-29T23:24:31.627704+00:00",
+    "last_seen_at": "2026-11-30T04:40:15.179245+00:00",
     "name": "Trace, 甘氨酸鎂粉，葡萄味，6.35 盎司（180 克）",
     "url": "https://iherb.co/cWt7YSm?utm_medium=appshare"
   },
@@ -367,7 +367,7 @@
     "last_notified_price": 46.38,
     "last_original_price": null,
     "last_price": 66.26,
-    "last_seen_at": "2026-11-29T14:38:04.165765+00:00",
+    "last_seen_at": "2026-11-30T04:40:15.179245+00:00",
     "name": "挪帝克, Ultimate Omega®，檸檬味，8 液量盎司（237 毫升）",
     "url": "https://iherb.co/tEcntWXT?rcode=RIS7436&utm_medium=appshare"
   },
@@ -509,7 +509,7 @@
     "url": "https://iherb.co/eY8Kugq3?rcode=RIS7436&utm_medium=appshare"
   },
   "iherb:39279": {
-    "currency": "TWD",
+    "currency": "USD",
     "history": [
       {
         "date": "2026-09-15T14:23:03.881343+00:00",
@@ -705,13 +705,18 @@
         "date": "2026-11-29T23:24:31.627704+00:00",
         "original_price": null,
         "price": 2885.0
+      },
+      {
+        "date": "2026-11-30T04:40:15.179245+00:00",
+        "original_price": null,
+        "price": 70.51
       }
     ],
     "last_notified_at": "2026-11-28T14:37:10.096020+00:00",
     "last_notified_price": 49.36,
     "last_original_price": null,
-    "last_price": 2885.0,
-    "last_seen_at": "2026-11-29T23:24:31.627704+00:00",
+    "last_price": 70.51,
+    "last_seen_at": "2026-11-30T04:40:15.179245+00:00",
     "name": "挪帝克, Ultimate Omega® Xtra 高級魚油，檸檬味，8 液量盎司（237 毫升）",
     "url": "https://iherb.co/GC15xmUh?rcode=RIS7436&utm_medium=appshare"
   },
