@@ -3,23 +3,23 @@
     "last_sent_at": "2026-11-30T04:44:09.976213+00:00"
   },
   "failtrack:iherb:https://iherb.co/GC15xmUh?rcode=RIS7436&utm_medium=appshare": {
-    "count": 0,
+    "count": 1,
     "last_notified_at": null
   },
   "failtrack:iherb:https://iherb.co/cWt7YSm?utm_medium=appshare": {
-    "count": 0,
+    "count": 1,
     "last_notified_at": null
   },
   "failtrack:iherb:https://iherb.co/eY8Kugq3?rcode=RIS7436&utm_medium=appshare": {
-    "count": 2,
+    "count": 0,
     "last_notified_at": null
   },
   "failtrack:iherb:https://iherb.co/tEcntWXT?rcode=RIS7436&utm_medium=appshare": {
-    "count": 2,
+    "count": 0,
     "last_notified_at": null
   },
   "failtrack:momo:https://www.momoshop.com.tw/product/12669677?simOrderYn=0": {
-    "count": 67,
+    "count": 68,
     "last_notified_at": "2026-12-04T09:20:41.468966+00:00"
   },
   "iherb:141329": {
@@ -377,7 +377,7 @@
     "last_notified_price": 46.38,
     "last_original_price": null,
     "last_price": 66.26,
-    "last_seen_at": "2026-12-03T13:57:07.154998+00:00",
+    "last_seen_at": "2026-12-05T04:50:39.928475+00:00",
     "name": "挪帝克, Ultimate Omega®，檸檬味，8 液量盎司（237 毫升）",
     "url": "https://iherb.co/tEcntWXT?rcode=RIS7436&utm_medium=appshare"
   },
@@ -519,7 +519,7 @@
     "last_notified_price": 29.99,
     "last_original_price": null,
     "last_price": 29.99,
-    "last_seen_at": "2026-12-03T13:57:07.154998+00:00",
+    "last_seen_at": "2026-12-05T04:50:39.928475+00:00",
     "name": "Force Factor, Ultimate Magtein®，L-蘇氨酸鎂，混合漿果味，60 片軟咀嚼片",
     "url": "https://iherb.co/eY8Kugq3?rcode=RIS7436&utm_medium=appshare"
   },
