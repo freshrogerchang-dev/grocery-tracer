@@ -3,11 +3,11 @@
     "last_sent_at": "2026-12-07T04:52:37.358145+00:00"
   },
   "failtrack:iherb:https://iherb.co/GC15xmUh?rcode=RIS7436&utm_medium=appshare": {
-    "count": 1,
+    "count": 0,
     "last_notified_at": null
   },
   "failtrack:iherb:https://iherb.co/cWt7YSm?utm_medium=appshare": {
-    "count": 0,
+    "count": 1,
     "last_notified_at": null
   },
   "failtrack:iherb:https://iherb.co/eY8Kugq3?rcode=RIS7436&utm_medium=appshare": {
@@ -19,7 +19,7 @@
     "last_notified_at": null
   },
   "failtrack:momo:https://www.momoshop.com.tw/product/12669677?simOrderYn=0": {
-    "count": 76,
+    "count": 77,
     "last_notified_at": "2026-12-07T17:39:45.896905+00:00"
   },
   "iherb:141329": {
@@ -210,7 +210,7 @@
     "url": "https://iherb.co/cWt7YSm?utm_medium=appshare"
   },
   "iherb:14702": {
-    "currency": "TWD",
+    "currency": "USD",
     "history": [
       {
         "date": "2026-09-15T14:23:03.881343+00:00",
@@ -386,18 +386,23 @@
         "date": "2026-12-08T05:50:07.925893+00:00",
         "original_price": null,
         "price": 2711.0
+      },
+      {
+        "date": "2026-12-08T17:18:32.057356+00:00",
+        "original_price": null,
+        "price": 66.26
       }
     ],
-    "last_notified_at": "2026-11-19T23:57:00.430648+00:00",
-    "last_notified_price": 46.38,
+    "last_notified_at": "2026-12-08T17:18:32.057356+00:00",
+    "last_notified_price": 66.26,
     "last_original_price": null,
-    "last_price": 2711.0,
-    "last_seen_at": "2026-12-08T05:50:07.925893+00:00",
+    "last_price": 66.26,
+    "last_seen_at": "2026-12-08T17:18:32.057356+00:00",
     "name": "挪帝克, Ultimate Omega®，檸檬味，8 液量盎司（237 毫升）",
     "url": "https://iherb.co/tEcntWXT?rcode=RIS7436&utm_medium=appshare"
   },
   "iherb:148754": {
-    "currency": "TWD",
+    "currency": "USD",
     "history": [
       {
         "date": "2026-09-15T14:23:03.881343+00:00",
@@ -533,13 +538,18 @@
         "date": "2026-12-08T05:50:07.925893+00:00",
         "original_price": null,
         "price": 1183.0
+      },
+      {
+        "date": "2026-12-08T17:18:32.057356+00:00",
+        "original_price": null,
+        "price": 29.99
       }
     ],
     "last_notified_at": "2026-12-02T09:33:54.526074+00:00",
     "last_notified_price": 29.99,
     "last_original_price": null,
-    "last_price": 1183.0,
-    "last_seen_at": "2026-12-08T05:50:07.925893+00:00",
+    "last_price": 29.99,
+    "last_seen_at": "2026-12-08T17:18:32.057356+00:00",
     "name": "Force Factor, Ultimate Magtein®，L-蘇氨酸鎂，混合漿果味，60 片軟咀嚼片",
     "url": "https://iherb.co/eY8Kugq3?rcode=RIS7436&utm_medium=appshare"
   },
@@ -761,7 +771,7 @@
     "last_notified_price": 59.93,
     "last_original_price": 70.51,
     "last_price": 59.93,
-    "last_seen_at": "2026-12-07T17:39:45.896905+00:00",
+    "last_seen_at": "2026-12-08T17:18:32.057356+00:00",
     "name": "挪帝克, Ultimate Omega® Xtra 高級魚油，檸檬味，8 液量盎司（237 毫升）",
     "url": "https://iherb.co/GC15xmUh?rcode=RIS7436&utm_medium=appshare"
   },
