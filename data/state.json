@@ -3,11 +3,11 @@
     "last_sent_at": "2026-12-07T04:52:37.358145+00:00"
   },
   "failtrack:iherb:https://iherb.co/GC15xmUh?rcode=RIS7436&utm_medium=appshare": {
-    "count": 0,
+    "count": 1,
     "last_notified_at": null
   },
   "failtrack:iherb:https://iherb.co/cWt7YSm?utm_medium=appshare": {
-    "count": 1,
+    "count": 0,
     "last_notified_at": null
   },
   "failtrack:iherb:https://iherb.co/eY8Kugq3?rcode=RIS7436&utm_medium=appshare": {
@@ -19,7 +19,7 @@
     "last_notified_at": null
   },
   "failtrack:momo:https://www.momoshop.com.tw/product/12669677?simOrderYn=0": {
-    "count": 77,
+    "count": 78,
     "last_notified_at": "2026-12-07T17:39:45.896905+00:00"
   },
   "iherb:141329": {
@@ -205,7 +205,7 @@
     "last_notified_price": 20.99,
     "last_original_price": null,
     "last_price": 702.0,
-    "last_seen_at": "2026-12-08T05:50:07.925893+00:00",
+    "last_seen_at": "2026-12-09T02:56:55.239038+00:00",
     "name": "Trace, 甘氨酸鎂粉，葡萄味，6.35 盎司（180 克）",
     "url": "https://iherb.co/cWt7YSm?utm_medium=appshare"
   },
@@ -397,12 +397,12 @@
     "last_notified_price": 66.26,
     "last_original_price": null,
     "last_price": 66.26,
-    "last_seen_at": "2026-12-08T17:18:32.057356+00:00",
+    "last_seen_at": "2026-12-09T02:56:55.239038+00:00",
     "name": "挪帝克, Ultimate Omega®，檸檬味，8 液量盎司（237 毫升）",
     "url": "https://iherb.co/tEcntWXT?rcode=RIS7436&utm_medium=appshare"
   },
   "iherb:148754": {
-    "currency": "USD",
+    "currency": "TWD",
     "history": [
       {
         "date": "2026-09-15T14:23:03.881343+00:00",
@@ -543,13 +543,18 @@
         "date": "2026-12-08T17:18:32.057356+00:00",
         "original_price": null,
         "price": 29.99
+      },
+      {
+        "date": "2026-12-09T02:56:55.239038+00:00",
+        "original_price": null,
+        "price": 1183.0
       }
     ],
     "last_notified_at": "2026-12-02T09:33:54.526074+00:00",
     "last_notified_price": 29.99,
     "last_original_price": null,
-    "last_price": 29.99,
-    "last_seen_at": "2026-12-08T17:18:32.057356+00:00",
+    "last_price": 1183.0,
+    "last_seen_at": "2026-12-09T02:56:55.239038+00:00",
     "name": "Force Factor, Ultimate Magtein®，L-蘇氨酸鎂，混合漿果味，60 片軟咀嚼片",
     "url": "https://iherb.co/eY8Kugq3?rcode=RIS7436&utm_medium=appshare"
   },
